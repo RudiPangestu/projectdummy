@@ -16,6 +16,7 @@ struct ContentView: View {
             Text("Hello, world!")
             Text("Hello, iyan!")
             Text("saya adlaah beliau")
+                .foregroundStyle(Color.blue)
             Button("Click me pliss") {
                 print("clicked")
             }
