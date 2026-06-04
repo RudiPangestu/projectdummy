@@ -15,6 +15,7 @@ struct ContentView: View {
                 .foregroundStyle(.tint)
             Text("Hello, world!")
             Text("Hello, iyan!")
+                .foregroundStyle(.red)
             Text("saya adlaah beliau")
                 .foregroundStyle(Color.blue)
             Button("Click me pliss") {
