@@ -16,7 +16,7 @@ struct ContentView: View {
             Text("Hello, world!")
             Text("Hello, iyan!")
             Text("saya adlaah beliau")
-            Button("Click me") {
+            Button("Click me pliss") {
                 print("clicked")
             }
         }
